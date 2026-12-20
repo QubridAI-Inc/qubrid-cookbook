@@ -1,0 +1,27 @@
+name: Update models and prices
+on:
+  schedule:
+    - cron: "27 9 * * *"     # every day, early morning in New York
+  workflow_dispatch:
+permissions: {}
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: QubridAI-Inc/.github
+          path: .pages
+          persist-credentials: false
+      - run: python3 .pages/update.py cookbook .
+      - name: Save the changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md MODELS.md
+          git diff --cached --quiet || { git commit -m "Update models and prices" && git push; }

@@ -1,114 +1,63 @@
-<img src="Assets\Images\qubrid_banner.png" width="100%"/>
+# Qubrid Cookbook: OpenAI-compatible API examples
 
-<!-- Links -->
-<p align="center">
-  <a href="https://qubrid.com/">🔗 Website</a> •
-  <a href="https://docs.platform.qubrid.com/">📖 Docs</a> •
-  <a href="https://platform.qubrid.com/playground">🧪 Playground</a> •
-  <a href="https://platform.qubrid.com/api-keys">🗝️ Get Model API Key </a> •
-  <a href="https://platform.qubrid.com/">🚀 Platform</a> •
-  <a href="https://www.qubrid.com/blog-news">📚 Blog</a>
-</p>
+Short, complete examples for calling open and frontier AI models through one OpenAI-compatible API: GPT-OSS, Nemotron, Qwen, DeepSeek, Kimi, GLM, MiniMax and more. Each file runs on its own, with no framework.
 
-# Qubrid Cookbook
+[Get an API key](https://www.qubrid.com/console) · [Models and prices](MODELS.md) · [Docs](https://www.qubrid.com/docs) · [Discord](https://discord.com/invite/Btsqxa6ZnQ)
 
-The Qubrid Cookbook is a comprehensive collection of code examples, guides, and tutorials designed to help developers build production-ready AI applications using [Qubrid AI](https://qubrid.com/). Whether you're deploying models, building agents, or fine-tuning for your specific use case, these recipes provide ready-to-use code you can integrate directly into your projects.
+## Set up
 
-## 🎯 About Qubrid AI
+1. Create a key in the [console](https://www.qubrid.com/console). Usage is prepaid, from $5, with no subscription and no fee when credits are added. A new account gets 20 free calls, once and with no card, on GPT-OSS 120B, NVIDIA Nemotron 3.5 Lightning, Nemotron 3.5 Content Safety and BGE Large EN v1.5. Every other model needs credits. In India, a top-up, from ₹199 by UPI, also brings 200 free calls a day for 30 days on GPT-OSS 120B, Nemotron 3.5 Lightning, Nemotron 3.5 Content Safety and BGE Large EN v1.5.
+2. Put it in your environment: `export QUBRID_API_KEY="your key"`
+3. Install the OpenAI SDK: `pip install openai` or `npm install openai`. The cURL examples need nothing else.
 
-Qubrid AI is a **full-stack AI platform** that eliminates infrastructure complexity, enabling you to:
+## Examples
 
-- ⚡ Access high-performance **GPU Virtual Machines**
-- 🤗 **Deploy models** from Hugging Face or use latest open-source models
-- 🧠 Run **reliable, scalable inference** with enterprise-grade performance
-- 🔧 **Fine-tune models** on your proprietary data
-- 📚 Build **custom RAG pipelines** and AI agents
-- ☁️ Deploy to **cloud and edge** environments seamlessly
+| What it does | Python | JavaScript | cURL |
+|---|---|---|---|
+| Ask a model a question | [chat.py](python/chat.py) | [chat.mjs](javascript/chat.mjs) | [chat.sh](curl/chat.sh) |
+| Show the answer as it is written | [stream.py](python/stream.py) | [stream.mjs](javascript/stream.mjs) | [stream.sh](curl/stream.sh) |
+| Let the model call your functions | [tools.py](python/tools.py) | [tools.mjs](javascript/tools.mjs) | |
+| Get answers as JSON you can trust | [json_output.py](python/json_output.py) | | |
+| Answer questions from your documents (RAG) | [rag.py](python/rag.py) | | |
+| Compare text by meaning (embeddings) | [embeddings.py](python/embeddings.py) | [embeddings.mjs](javascript/embeddings.mjs) | [embeddings.sh](curl/embeddings.sh) |
+| Ask about an image | [vision.py](python/vision.py) | [vision.mjs](javascript/vision.mjs) | [vision.sh](curl/vision.sh) |
+| Compare models on speed and cost | [compare_models.py](python/compare_models.py) | | |
 
-**No setup. No infra headaches. Just build and ship AI.**
+Everything except the image example works with the free calls of a new account.
 
-## 🚀 Getting Started
+## Popular models
 
-### Prerequisites
+| Model | Made by | Context | Input / output per 1M tokens | Model ID |
+|---|---|---|---|---|
+| [NVIDIA Nemotron 3.5 Lightning](https://www.qubrid.com/models/nemotron-3.5-lightning) (20 free calls) | NVIDIA | 256K | $0.03 / $0.12 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16` |
+| [GPT-OSS 120B](https://www.qubrid.com/models/gpt-oss-120b) (20 free calls) | OpenAI | 128K | $0.025 / $0.14 | `openai/gpt-oss-120b` |
+| [Qwen4 35B A3B](https://www.qubrid.com/models/qwen4-35b-a3b) | Alibaba (Qwen) | 1M | $0.08 / $0.45 | `qwen4-35b-a3b-sg` |
+| [MiniMax M4](https://www.qubrid.com/models/minimax-m4) | MiniMax | 1M | $1.00 / $3.88 | `MiniMax-M4` |
+| [GLM 5.4](https://www.qubrid.com/models/glm-5.4) | Z.ai | 1M | $1.75 / $5.50 | `glm-5.4-sg` |
+| [Kimi K3.1 Pro](https://www.qubrid.com/models/kimi-k3.1-pro) | Moonshot AI | 1M | $2.30 / $12.02 | `kimi-k3.1-pro` |
+| [DeepSeek V4.1 Flash](https://www.qubrid.com/models/deepseek-v4.1-flash) | DeepSeek | 1M | $0.36 / $1.42 | `deepseek-v4.1-flash` |
+| [Gemma 4 31B](https://www.qubrid.com/models/gemma-4-31b) | Google | 32K | $0.085 / $0.32 | `google/gemma-4-31B-it` |
 
-To use the examples in this cookbook, you'll need:
+[All 66 current models, with prices and model IDs](MODELS.md)
 
-- A Qubrid AI API key - **[Sign up for free](https://platform.qubrid.com/)** ⚡
-- Python 3.8+
-- Basic understanding of AI/ML concepts
+## Switch from OpenAI or OpenRouter
 
-### Get Your API Key
+Change two lines, and set `model` to a [Qubrid model ID](MODELS.md):
 
-1. Visit [platform.qubrid.com](https://platform.qubrid.com/) and create a free account
-2. Navigate to your dashboard
-3. Go to **Settings → API Keys**
-4. Generate your API key and you're ready to go! 🎉
+```python
+client = OpenAI(
+    base_url="https://api.qubrid.com/api/v1",
+    api_key=os.environ["QUBRID_API_KEY"],
+)
+```
 
-## 📚 Cookbooks
+More: [coming from OpenRouter](https://www.qubrid.com/openrouter-alternative) · [use Qubrid in Cursor](https://www.qubrid.com/docs/cursor) · [in Continue](https://www.qubrid.com/docs/continue) · [API reference](https://www.qubrid.com/docs/api-reference)
 
-| Cookbook                                                                                                                                                      | Description                                                                                                                                                                 |
-| :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **🤖 Agents**                                                                                                                                                 |                                                                                                                                                                             |
-| [Claude Sonnet 4.6 API Gmail Outlook Newsletter Agent Multi-agent Example](./Agents/Claude_Sonnet_4.6_API_Gmail_Outlook_Newsletter_Agent_Multi-agent_Example) | Multi-agent example for managing emails and newsletters.                                                                                                                    |
-| [GLM-5 API Content Writer Agent Example](./Agents/GLM-5_API_Content_Writer_Agent_Example)                                                                     | AI agent for content writing using GLM-5 API.                                                                                                                               |
-| [Hunyan OCR API Multilingual Translation Agent Example](./Agents/Hunyan_OCR_API_Multilingual_Translation_Agent_Example)                                       | Specializes in extracting text from images through advanced OCR and translating it to 48+ languages using intelligent AI agents.                                            |
-| [Image Restoration Agent](./Deprecated/Image_Restoration_Agent)                                                                                               | AI agent for image restoration and enhancement.                                                                                                                             |
-| [MiniMax-M2.5 API Long Context Agent Example](./Agents/MiniMax-M2.5_API_Long_Context_Agent_Example)                                                           | Long context agent example using MiniMax API.                                                                                                                               |
-| [Mistral-7B-Instruct-v0.3 API Resume Optimizer Agentic App Example](./Agents/Mistral-7B-Instruct-v0.3_API_Resume_Optimizer_Agentic_App_Example)               | Agentic application for resume optimization using Mistral-7B.                                                                                                               |
-| **🧠 LLM Applications**                                                                                                                                       |                                                                                                                                                                             |
-| [GPT-OSS-120B API Reasoning Chatbot Example](./LLMs/GPT-OSS-120B_API_Reasoning_Chatbot_Example)                                                               | Build conversational AI with advanced reasoning capabilities.                                                                                                               |
-| [Kimi-K2-Thinking API Think Trace AI Example](./LLMs/Kimi-K2-Thinking_API_Think_Trace_AI_Example)                                                             | Think trace AI example using Kimi-K2-Thinking API.                                                                                                                          |
-| [Kimi-K2.5 API Landing Page Creator Example](./LLMs/Kimi-K2.5_API_Landing_Page_Creator_Example)                                                               | AI landing page creator application using Kimi API.                                                                                                                         |
-| [Pro AI Image Creator](./Deprecated/pro_ai_image_creator)                                                                                                     | Professional AI image generation application.                                                                                                                               |
-| **👁️ Multimodal AI**                                                                                                                                          |                                                                                                                                                                             |
-| [Qwen3-VL-30B-A3B-Instruct API Medical Prescription Chatbot Example](./Multimodal/Qwen3-VL-30B-A3B-Instruct_API_Medical_Prescription_Chatbot_Example)         | Analyzes medical prescriptions (handwritten or digital) through a multi-step vision reasoning pipeline, extracting structured data, and providing focused medical insights. |
-| [Qwen3-VL-30B-A3B-Instruct API Nutri Vision App Example](./Multimodal/Qwen3-VL-30B-A3B-Instruct_API_Nutri_Vision_App_Example)                                 | Multimodal vision language model to provide comprehensive nutritional analysis from a single food image.                                                                    |
-| [Qwen3-VL-30B-A3B-Instruct API Smart Inspection Chatbot Example](./Multimodal/Qwen3-VL-30B-A3B-Instruct_API_Smart_Inspection_Chatbot_Example)                 | Vision based quality control assistant that transforms how industrial teams inspect and diagnose equipment.                                                                 |
-| [Qwen3-VL-30B-A3B-Instruct API Vision Chatbot Example](./Multimodal/Qwen3-VL-30B-A3B-Instruct_API_Vision_Chatbot_Example)                                     | General-purpose multimodal conversation assistant.                                                                                                                          |
-| [Whisper Large GPT OSS](./Deprecated/whisper_large_gpt_oss)                                                                                                   | Audio processing and transcription using Whisper Large.                                                                                                                     |
-| **📓 Notebooks**                                                                                                                                              |                                                                                                                                                                             |
-| [GPT OSS 120B API Confidence Aware RAG Example](./Notebooks/GPT_OSS_120B_API_Confidence_Aware_RAG_Example.ipynb)                                              | Jupyter notebook example for confidence aware RAG.                                                                                                                          |
-| [GPT OSS 120B API Email Agent with HITL Example](./Notebooks/GPT_OSS_120B_API_Email_Agent_with_HITL_Example.ipynb)                                            | Human-in-the-loop email agent example.                                                                                                                                      |
-| [GPT OSS 120B API Langgraph Conditional Workflows Example](./Notebooks/GPT_OSS_120B_API_Langgraph_Conditional_Workflows_Example.ipynb)                        | Building conditional workflows with Langgraph.                                                                                                                              |
-| [GPT OSS 120B API Langgraph Youtube Agent Example](./Notebooks/GPT_OSS_120B_API_Langgraph_Youtube_Agent_Example.ipynb)                                        | Langgraph agent example for interacting with Youtube.                                                                                                                       |
-| [GPT OSS 20B API Tool using Agent Example](./Notebooks/GPT_OSS_20B_API_Tool_using_Agent_Example.ipynb)                                                        | Example showing a 20B model using tools.                                                                                                                                    |
+## Read more
 
-## 📺 Video Tutorials
+- [Muse Glimmer Pricing: API Cost per 1M Tokens](https://www.qubrid.com/blog/muse-glimmer-pricing-api-cost-per-1m-tokens)
+- [GLM-5.3-Flash: Benchmarks, API Pricing, and the Complete Developer Guide](https://www.qubrid.com/blog/glm-53-flash-benchmarks-api-pricing-and-the-complete-developer-guide)
+- [Qwen3.8-27B Pricing: API Cost per 1M Tokens](https://www.qubrid.com/blog/qwen38-27b-pricing-api-cost-per-1m-tokens)
+- [GLM-5.3 API Is Now Live on Qubrid AI: Benchmarks, Architecture, Pricing, and How to Call It](https://www.qubrid.com/blog/glm-5-3-api-now-live-on-qubrid-ai)
 
-Learn by watching! Check out our comprehensive video tutorials on YouTube:
-
-- [Qubrid AI YouTube Channel](https://www.youtube.com/@QubridAI) - Complete tutorials and guides
-- [Cookbook Series Playlist](https://www.youtube.com/playlist?list=PLoaE-lmLecgPoYuSa2BsmlJ8isKB5KFtq) - Step-by-step cookbook walkthroughs
-
-Subscribe to stay updated with the latest tutorials and product demos!
-
-## 🤝 Contributing
-
-We welcome contributions from the community! To add your cookbook or improve existing ones:
-
-1. Fork this repository
-2. Create your cookbook following our structure guidelines
-3. Submit a pull request
-
-## 📖 Explore Further
-
-### Official Resources
-
-- [🌐 Qubrid Website](https://qubrid.com/) - Learn about our platform and services
-- [🚀 Qubrid Platform](https://platform.qubrid.com/) - Access your dashboard and projects
-- [📖 Documentation](https://docs.platform.qubrid.com/) - Complete API and platform docs
-- [🧪 Playground](https://platform.qubrid.com/playground) - Test models interactively
-- [🗝️ Model API](https://platform.qubrid.com/api-keys) - Get Model API Key
-- [📚 Blog](https://www.qubrid.com/blog-news) - Latest updates and technical articles
-
-### Community & Learning
-
-- [📺 YouTube Channel](https://www.youtube.com/@QubridAI) - Video tutorials and demos
-- [🎬 Cookbook Playlist](https://www.youtube.com/playlist?list=PLoaE-lmLecgPoYuSa2BsmlJ8isKB5KFtq) - Step-by-step guides
-- [💼 LinkedIn](https://www.linkedin.com/company/qubrid) - Professional updates and insights
-
----
-
-<p align="center">
-  <strong>Made with ❤️ by <a href="https://qubrid.com">Qubrid AI</a></strong>
-</p>
+Found a problem, or missing an example? Open an issue. Licensed under [MIT](LICENSE).
