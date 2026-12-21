@@ -38,7 +38,7 @@ Everything except the image example works with the free calls of a new account.
 | [DeepSeek V4.1 Flash](https://www.qubrid.com/models/deepseek-v4.1-flash) | DeepSeek | 1M | $0.36 / $1.42 | `deepseek-v4.1-flash` |
 | [Gemma 4 31B](https://www.qubrid.com/models/gemma-4-31b) | Google | 32K | $0.085 / $0.32 | `google/gemma-4-31B-it` |
 
-[All 66 current models, with prices and model IDs](MODELS.md)
+[All 67 current models, with prices and model IDs](MODELS.md)
 
 ## Switch from OpenAI or OpenRouter
 

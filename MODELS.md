@@ -1,6 +1,6 @@
 # AI model API prices, context and model IDs
 
-66 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
+67 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
 
 Prices are in US dollars per 1 million tokens. Some models cost more for long inputs; the model's page has the details.
 
@@ -70,5 +70,6 @@ Prices are in US dollars per 1 million tokens. Some models cost more for long in
 | [Qwen3.8 2.4T A95B](https://www.qubrid.com/models/qwen3.8-2.4t-a95b) | Alibaba (Qwen) |  | Yes | 1M | $2.50 | $7.50 | `qwen3.8-2.4t-a95b` |
 | [Qwen3.7 Max Preview](https://www.qubrid.com/models/qwen3.7-max-preview) | Alibaba (Qwen) |  | No | 1M | $3.13 | $9.38 | `qwen3.7-max-preview` |
 | [Qwen3.7 Flash](https://www.qubrid.com/models/qwen3.7-flash) | Alibaba (Qwen) |  | No | 1M | $0.04 | $0.17 | `qwen3.7-flash` |
+| [NVIDIA Nemotron Cascade 3 30B-A3B (4-bit)](https://www.qubrid.com/models/nemotron-cascade-3-30b-a3b-4bit) | NVIDIA |  | Yes | 128K | $0.04 | $0.16 | `QubridAI/Nemotron-Labs-Cascade-3-30B-A3B-W4A16` |
 | [GLM 5.3 Prime](https://www.qubrid.com/models/glm-5.3-prime) | Z.ai |  | Yes | 1M | $3.50 | $11.00 | `glm-5.3-prime` |
 | [GLM 5.2 Fast Preview](https://www.qubrid.com/models/glm-5.2-fast-preview) | Z.ai |  | Yes | 1M | $3.50 | $11.00 | `glm-5.2-fast-preview` |
