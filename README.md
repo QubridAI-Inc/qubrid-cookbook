@@ -31,7 +31,7 @@ Everything except the image example works with the free calls of a new account.
 |---|---|---|---|---|
 | [NVIDIA Nemotron 3.5 Lightning](https://www.qubrid.com/models/nemotron-3.5-lightning) (20 free calls) | NVIDIA | 256K | $0.03 / $0.12 | `nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16` |
 | [GPT-OSS 120B](https://www.qubrid.com/models/gpt-oss-120b) (20 free calls) | OpenAI | 128K | $0.025 / $0.14 | `openai/gpt-oss-120b` |
-| [Qwen4 35B A3B](https://www.qubrid.com/models/qwen4-35b-a3b) | Alibaba (Qwen) | 1M | $0.08 / $0.45 | `qwen4-35b-a3b-sg` |
+| [Qwen4 35B A3B](https://www.qubrid.com/models/qwen4-35b-a3b) | Qwen | 1M | $0.08 / $0.45 | `qwen4-35b-a3b-sg` |
 | [MiniMax M4](https://www.qubrid.com/models/minimax-m4) | MiniMax | 1M | $1.00 / $3.88 | `MiniMax-M4` |
 | [GLM 5.4](https://www.qubrid.com/models/glm-5.4) | Z.ai | 1M | $1.75 / $5.50 | `glm-5.4-sg` |
 | [Kimi K3.1 Pro](https://www.qubrid.com/models/kimi-k3.1-pro) | Moonshot AI | 1M | $2.30 / $12.02 | `kimi-k3.1-pro` |
