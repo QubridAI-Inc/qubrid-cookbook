@@ -36,14 +36,14 @@ Prices are in US dollars per 1 million tokens. Some models cost more for long in
 | [Kimi K2.7 Code](https://www.qubrid.com/models/kimi-k2.7-code) | Moonshot AI | 2026-06-12 | Yes | 256K | $1.12 | $4.65 | `kimi-k2.7-code` |
 | [Qwen3.7 Max 2026.06.08](https://www.qubrid.com/models/qwen3.7-max-2026-06-08) | Qwen | 2026-06-08 | No | 1M | $2.07 | $6.19 | `qwen3.7-max-2026-06-08` |
 | [Nemotron 3.5 Content Safety](https://www.qubrid.com/models/nemotron-3.5-content-safety) | NVIDIA | 2026-06-02 | Yes | 128K | $0.04 | $0.12 | `nvidia/Nemotron-3.5-Content-Safety` |
-| [Qwen3.7 Plus](https://www.qubrid.com/models/qwen3.7-plus) | Qwen | 2026-06-01 | No | 1M | $0.50 | $2.00 | `qwen3.7-plus` |
+| [Qwen3.7 Plus](https://www.qubrid.com/models/qwen3.7-plus) | Qwen | 2026-06-01 | No | 1M | $0.40 | $1.60 | `qwen3.7-plus` |
 | [GLM 5.2](https://www.qubrid.com/models/glm-5.2) | Z.ai | 2026-06-01 | Yes | 1M | $1.75 | $5.50 | `glm-5.2` |
 | [GLM 5.1](https://www.qubrid.com/models/glm-5.1) | Z.ai | 2026-06-01 | Yes | 200K | $1.04 | $4.13 | `glm-5.1` |
 | [Qwen3.7 Plus 2026.05.26](https://www.qubrid.com/models/qwen3.7-plus-2026-05-26) | Qwen | 2026-05-26 | No | 1M | $0.35 | $1.38 | `qwen3.7-plus-2026-05-26` |
 | [Qwen3.7 Max 2026.05.20](https://www.qubrid.com/models/qwen3.7-max-2026-05-20) | Qwen | 2026-05-20 | No | 1M | $2.07 | $6.19 | `qwen3.7-max-2026-05-20` |
 | [Qwen3.7 Max 2026.05.17](https://www.qubrid.com/models/qwen3.7-max-2026-05-17) | Qwen | 2026-05-17 | No | 1M | $3.13 | $9.38 | `qwen3.7-max-2026-05-17` |
 | [Qwen3.7 Max](https://www.qubrid.com/models/qwen3.7-max) | Qwen | 2026-05-01 | No | 1M | $3.13 | $9.38 | `qwen3.7-max` |
-| [DeepSeek V4 Pro](https://www.qubrid.com/models/deepseek-v4-pro) | DeepSeek | 2026-04-24 | Yes | 1M | $3.00 | $6.00 | `deepseek-v4-pro` |
+| [DeepSeek V4 Pro](https://www.qubrid.com/models/deepseek-v4-pro) | DeepSeek | 2026-04-24 | Yes | 1M | $1.04 | $2.07 | `deepseek-v4-pro` |
 | [Qwen3.6 27B](https://www.qubrid.com/models/qwen3.6-27b) | Qwen | 2026-04-22 | Yes | 256K | $0.75 | $4.50 | `qwen3.6-27b` |
 | [Qwen3.6 Flash 2026.04.16](https://www.qubrid.com/models/qwen3.6-flash-2026-04-16) | Qwen | 2026-04-16 | No | 1M | $0.21 | $1.24 | `qwen3.6-flash-2026-04-16` |
 | [Qwen3.6 35B A3B](https://www.qubrid.com/models/qwen3.6-35b-a3b) | Qwen | 2026-04-16 | Yes | 256K | $0.31 | $1.86 | `qwen3.6-35b-a3b` |
