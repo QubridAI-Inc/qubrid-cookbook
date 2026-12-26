@@ -1,6 +1,6 @@
 # AI model API prices, context and model IDs
 
-67 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
+68 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
 
 Prices are in US dollars per 1 million tokens. Some models cost more for long inputs; the model's page has the details.
 
@@ -10,6 +10,7 @@ Prices are in US dollars per 1 million tokens. Some models cost more for long in
 | [DeepSeek V4.1 Flash 1214](https://www.qubrid.com/models/deepseek-v4.1-flash-1214) | DeepSeek | 2026-12-14 | Yes | 1M | $0.38 | $1.50 | `deepseek-v4.1-flash-1214` |
 | [Qwen4 35B A3B](https://www.qubrid.com/models/qwen4-35b-a3b) | Qwen | 2026-12-04 | Yes | 1M | $0.08 | $0.45 | `qwen4-35b-a3b-sg` |
 | [MiniMax M4](https://www.qubrid.com/models/minimax-m4) | MiniMax | 2026-12-03 | No | 1M | $1.00 | $3.88 | `MiniMax-M4` |
+| [Amazon Ergo 1.0](https://www.qubrid.com/models/amazon-ergo-1.0) | Amazon | 2026-12-01 | Yes | 1M | $1.50 | $4.15 | `amazon-ergo-1.0` |
 | [GLM 5.4](https://www.qubrid.com/models/glm-5.4) | Z.ai | 2026-11-23 | No | 1M | $1.75 | $5.50 | `glm-5.4-sg` |
 | [GLM 5.3 FlashX Legal](https://www.qubrid.com/models/glm-5.3-flashx-legal) | Z.ai | 2026-11-02 | No | 1M | $0.46 | $1.56 | `glm-5.3-flashx-legal` |
 | [Qwen4 Max](https://www.qubrid.com/models/qwen4-max) | Qwen | 2026-11-01 | No | 1M | $1.88 | $5.63 | `qwen4-max` |

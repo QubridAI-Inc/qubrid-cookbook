@@ -33,12 +33,12 @@ Everything except the image example works with the free calls of a new account.
 | [GPT-OSS 120B](https://www.qubrid.com/models/gpt-oss-120b) (20 free calls) | OpenAI | 128K | $0.025 / $0.14 | `openai/gpt-oss-120b` |
 | [Qwen4 35B A3B](https://www.qubrid.com/models/qwen4-35b-a3b) | Qwen | 1M | $0.08 / $0.45 | `qwen4-35b-a3b-sg` |
 | [MiniMax M4](https://www.qubrid.com/models/minimax-m4) | MiniMax | 1M | $1.00 / $3.88 | `MiniMax-M4` |
+| [Amazon Ergo 1.0](https://www.qubrid.com/models/amazon-ergo-1.0) | Amazon | 1M | $1.50 / $4.15 | `amazon-ergo-1.0` |
 | [GLM 5.4](https://www.qubrid.com/models/glm-5.4) | Z.ai | 1M | $1.75 / $5.50 | `glm-5.4-sg` |
 | [Kimi K3.1 Pro](https://www.qubrid.com/models/kimi-k3.1-pro) | Moonshot AI | 1M | $2.30 / $12.02 | `kimi-k3.1-pro` |
 | [DeepSeek V4.1 Flash](https://www.qubrid.com/models/deepseek-v4.1-flash) | DeepSeek | 1M | $0.36 / $1.42 | `deepseek-v4.1-flash` |
-| [Gemma 4 31B](https://www.qubrid.com/models/gemma-4-31b) | Google | 32K | $0.085 / $0.32 | `google/gemma-4-31B-it` |
 
-[All 67 current models, with prices and model IDs](MODELS.md)
+[All 68 current models, with prices and model IDs](MODELS.md)
 
 ## Switch from OpenAI or OpenRouter
 
@@ -57,7 +57,7 @@ More: [coming from OpenRouter](https://www.qubrid.com/openrouter-alternative) ·
 
 - [Muse Glimmer Pricing: API Cost per 1M Tokens](https://www.qubrid.com/blog/muse-glimmer-pricing-api-cost-per-1m-tokens)
 - [GLM-5.3-Flash: Benchmarks, API Pricing, and the Complete Developer Guide](https://www.qubrid.com/blog/glm-53-flash-benchmarks-api-pricing-and-the-complete-developer-guide)
-- [Qwen3.8-27B Pricing: API Cost per 1M Tokens](https://www.qubrid.com/blog/qwen38-27b-pricing-api-cost-per-1m-tokens)
+- [Qwen3.8-27B Benchmarks: Official and Independent Results](https://www.qubrid.com/blog/qwen38-27b-benchmarks-official-and-independent-results)
 - [GLM-5.3 API Is Now Live on Qubrid AI: Benchmarks, Architecture, Pricing, and How to Call It](https://www.qubrid.com/blog/glm-5-3-api-now-live-on-qubrid-ai)
 
 Found a problem, or missing an example? Open an issue. Licensed under [MIT](LICENSE).
