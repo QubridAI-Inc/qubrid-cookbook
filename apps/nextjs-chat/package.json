@@ -1,0 +1,14 @@
+{
+  "name": "qubrid-nextjs-chat",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@ai-sdk/react": "^4.0.217",
+    "@qubrid/ai-sdk-provider": "^0.1.0",
+    "ai": "^7.1.21",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  }
+}
