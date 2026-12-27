@@ -1,0 +1,2 @@
+langchain-qubrid>=0.1.0
+langgraph>=1.0
