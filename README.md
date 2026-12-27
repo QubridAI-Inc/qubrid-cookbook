@@ -1,6 +1,6 @@
 # Qubrid Cookbook: OpenAI-compatible API examples
 
-Short, complete examples for calling open and frontier AI models through one OpenAI-compatible API: GPT-OSS, Nemotron, Qwen, DeepSeek, Kimi, GLM, MiniMax and more. Each file runs on its own, with no framework.
+Short, complete examples for calling open and frontier AI models through one OpenAI-compatible API: GPT-OSS, Nemotron, Qwen, DeepSeek, Kimi, GLM, MiniMax and more. Each file runs on its own, with no framework. For something bigger, start from an [example app](#example-apps).
 
 [Get an API key](https://www.qubrid.com/console) · [Models and prices](MODELS.md) · [Docs](https://www.qubrid.com/docs) · [Discord](https://discord.com/invite/Btsqxa6ZnQ)
 
@@ -24,6 +24,13 @@ Short, complete examples for calling open and frontier AI models through one Ope
 | Compare models on speed and cost | [compare_models.py](python/compare_models.py) | | |
 
 Everything except the image example works with the free calls of a new account.
+
+## Example apps
+
+| App | Made with |
+|---|---|
+| [Chat page with a model picker](apps/nextjs-chat) | Next.js, [AI SDK](https://github.com/QubridAI-Inc/ai-sdk-provider) |
+| [Agent that answers from your files](apps/langgraph-agent) | LangGraph, [LangChain](https://github.com/QubridAI-Inc/langchain-qubrid) |
 
 ## Popular models
 
