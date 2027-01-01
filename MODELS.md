@@ -1,6 +1,6 @@
 # AI model API prices, context and model IDs
 
-68 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
+69 current models on Qubrid's OpenAI-compatible API, newest first. This list is updated every day from [qubrid.com](https://www.qubrid.com/models), which also has older versions.
 
 Prices are in US dollars per 1 million tokens. Some models cost more for long inputs; the model's page has the details.
 
@@ -67,10 +67,11 @@ Prices are in US dollars per 1 million tokens. Some models cost more for long in
 | [Qwen MT Plus](https://www.qubrid.com/models/qwen-mt-plus) | Qwen | 2025-07-24 | No | 16K | $0.33 | $0.97 | `qwen-mt-plus` |
 | [Reka Flash 3](https://www.qubrid.com/models/reka-flash-3) | Reka AI | 2025-03-10 | Yes | 64K | $0.13 | $0.25 | `reka-flash-3` |
 | [Text Embedding V3](https://www.qubrid.com/models/text-embedding-v3) | Qwen | 2024-07-12 | No | 8K | $0.09 | - | `text-embedding-v3` |
-| [BGE Large EN v1.5](https://www.qubrid.com/models/bge-large-en-v1.5) | BAAI | 2023-09-12 | Yes | 1K | $0.007 | - | `BAAI/bge-large-en-v1.5` |
+| [BGE Large EN v1.5](https://www.qubrid.com/models/bge-large-en-v1.5) | BAAI | 2023-09-12 | No |  | $0.007 | - | `BAAI/bge-large-en-v1.5` |
 | [Qwen3.8 2.4T A95B](https://www.qubrid.com/models/qwen3.8-2.4t-a95b) | Qwen |  | Yes | 1M | $2.50 | $7.50 | `qwen3.8-2.4t-a95b` |
 | [Qwen3.7 Max Preview](https://www.qubrid.com/models/qwen3.7-max-preview) | Qwen |  | No | 1M | $3.13 | $9.38 | `qwen3.7-max-preview` |
 | [Qwen3.7 Flash](https://www.qubrid.com/models/qwen3.7-flash) | Qwen |  | No | 1M | $0.04 | $0.17 | `qwen3.7-flash` |
 | [NVIDIA Nemotron Cascade 3 30B-A3B (4-bit)](https://www.qubrid.com/models/nemotron-cascade-3-30b-a3b-4bit) | NVIDIA |  | Yes | 128K | $0.04 | $0.16 | `QubridAI/Nemotron-Labs-Cascade-3-30B-A3B-W4A16` |
+| [Kimi K3.2 Flash](https://www.qubrid.com/models/kimi-k3.2-flash) | Moonshot AI |  | No | 1M | $0.38 | $1.50 | `kimi-k3.2-flash` |
 | [GLM 5.3 Prime](https://www.qubrid.com/models/glm-5.3-prime) | Z.ai |  | Yes | 1M | $3.50 | $11.00 | `glm-5.3-prime` |
 | [GLM 5.2 Fast Preview](https://www.qubrid.com/models/glm-5.2-fast-preview) | Z.ai |  | Yes | 1M | $3.50 | $11.00 | `glm-5.2-fast-preview` |

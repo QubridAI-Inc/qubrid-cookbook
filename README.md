@@ -45,7 +45,7 @@ Everything except the image example works with the free calls of a new account.
 | [Kimi K3.1 Pro](https://www.qubrid.com/models/kimi-k3.1-pro) | Moonshot AI | 1M | $2.30 / $12.02 | `kimi-k3.1-pro` |
 | [DeepSeek V4.1 Flash](https://www.qubrid.com/models/deepseek-v4.1-flash) | DeepSeek | 1M | $0.36 / $1.42 | `deepseek-v4.1-flash` |
 
-[All 68 current models, with prices and model IDs](MODELS.md)
+[All 69 current models, with prices and model IDs](MODELS.md)
 
 ## Switch from OpenAI or OpenRouter
 
@@ -59,12 +59,5 @@ client = OpenAI(
 ```
 
 More: [coming from OpenRouter](https://www.qubrid.com/openrouter-alternative) · [use Qubrid in Cursor](https://www.qubrid.com/docs/cursor) · [in Continue](https://www.qubrid.com/docs/continue) · [API reference](https://www.qubrid.com/docs/api-reference)
-
-## Read more
-
-- [Muse Glimmer Pricing: API Cost per 1M Tokens](https://www.qubrid.com/blog/muse-glimmer-pricing-api-cost-per-1m-tokens)
-- [GLM-5.3-Flash: Benchmarks, API Pricing, and the Complete Developer Guide](https://www.qubrid.com/blog/glm-53-flash-benchmarks-api-pricing-and-the-complete-developer-guide)
-- [Qwen3.8-27B Benchmarks: Official and Independent Results](https://www.qubrid.com/blog/qwen38-27b-benchmarks-official-and-independent-results)
-- [GLM-5.3 API Is Now Live on Qubrid AI: Benchmarks, Architecture, Pricing, and How to Call It](https://www.qubrid.com/blog/glm-5-3-api-now-live-on-qubrid-ai)
 
 Found a problem, or missing an example? Open an issue. Licensed under [MIT](LICENSE).
